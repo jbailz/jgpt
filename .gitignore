@@ -1,0 +1,17 @@
+# Rust build output and rustfmt backups
+/target/
+**/*.rs.bk
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Local training data
+/data/
+
+# Local temporary files
+/tmp/
